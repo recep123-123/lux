@@ -1,0 +1,11 @@
+{
+  "name": "omninomics-6-4-0-hyperliquid",
+  "version": "6.4.0",
+  "private": true,
+  "scripts": {
+    "build": "echo Static Vercel deployment ready",
+    "start": "echo Deploy to Vercel or open public/index.html"
+  },
+  "dependencies": {},
+  "description": "OMNINOMICS v6.4 Hyperliquid Public Data Motoru + v6.3 Performans Paketi"
+}
